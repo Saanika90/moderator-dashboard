@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+header {
+  background: #2f80ed;
+  color: white;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+.users, .posts {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  width: 50%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+li:hover {
+  background: #f0f4ff;
+}
+
+.post {
+  margin-bottom: 15px;
+}
